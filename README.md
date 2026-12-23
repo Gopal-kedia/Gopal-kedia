@@ -12,9 +12,10 @@ I build and run the internal systems behind a multi-city real estate brokerage: 
 
 ### What I work on
 
-**CRM**
+**CRM and ERP**
 - **Zoho CRM:** Deluge functions, custom widgets, blueprints, approvals, lead assignment and duplicate prevention
 - **Salesforce:** Apex webhooks for property portal leads, custom report maintenance, and lead sync through the REST API and n8n
+- **ERPNext:** earlier hands-on work, including client and server scripts
 
 **Google Apps Script**
 - Revenue and incentive dashboards with role-based access
@@ -42,11 +43,7 @@ I build and run the internal systems behind a multi-city real estate brokerage: 
 
 ### Tools
 
-`JavaScript` `Google Apps Script` `Deluge` `Apex` `SQL` `HTML/CSS` `n8n` `Zoho One` `Salesforce` `Zoho Analytics` `WhatsApp Cloud API` `Chatwoot` `OpenAI API` `Qdrant` `Next.js` `Netlify` `Cloudron`
-
-### Open source
-
-- Reported a WhatsApp Cloud billing bug in Chatwoot: [#17185](https://github.com/chatwoot/chatwoot/issues/17185)
+`JavaScript` `Google Apps Script` `Deluge` `Apex` `SQL` `HTML/CSS` `n8n` `Zoho One` `Salesforce` `ERPNext` `Zoho Analytics` `WhatsApp Cloud API` `Chatwoot` `OpenAI API` `Qdrant` `Next.js` `Netlify` `Cloudron`
 
 ### Visitor count
 
